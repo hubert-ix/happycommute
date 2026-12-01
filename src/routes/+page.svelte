@@ -165,8 +165,8 @@
 						<thead>
 							<tr>
 								<th>House</th>
-								<th class="c">Morning<small>to work</small></th>
-								<th class="c">Evening<small>home</small></th>
+								<th class="c">Morning</th>
+								<th class="c">Evening</th>
 								<th class="c">Round trip</th>
 								<th class="c">Morning range</th>
 								<th class="c">Evening range</th>
@@ -196,6 +196,7 @@
 				</div>
 			</section>
 
+			<!--
 			<section>
 				<h2>Weekly averages <small>morning / evening</small></h2>
 				<div class="card">
@@ -223,9 +224,10 @@
 					</table>
 				</div>
 			</section>
+			-->
 
 			<section>
-				<h2>Daily readings <small>8:00 / 16:30</small></h2>
+				<h2>Daily readings <small>morning / evening</small></h2>
 				<div class="card">
 					<table>
 						<thead>
@@ -282,7 +284,7 @@
 	}
 
 	main {
-		max-width: 1280px;
+		max-width: 1300px;
 		margin: 0 auto;
 		padding: 2.5rem 1.25rem 4rem;
 	}
