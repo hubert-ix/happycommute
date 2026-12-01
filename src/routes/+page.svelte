@@ -284,7 +284,7 @@
 	}
 
 	main {
-		max-width: 1300px;
+		max-width: 1280px;
 		margin: 0 auto;
 		padding: 2.5rem 1.25rem 4rem;
 	}
@@ -378,7 +378,7 @@
 	.pill.error { background: var(--red-bg); color: var(--red); cursor: help; }
 
 	.pair { white-space: nowrap; }
-	.pair .pill { min-width: 2.4rem; padding: 0.2rem 0.45rem; }
+	.pair .pill { min-width: 1.8rem; padding: 0.2rem 0.45rem; }
 	.slash { color: #c9c2b5; margin: 0 0.2rem; }
 
 	.empty {
