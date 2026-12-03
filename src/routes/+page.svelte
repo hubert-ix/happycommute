@@ -244,7 +244,6 @@
 										{@const pm = d.cells[h.id].pm}
 										<td class="c pair">
 											{#if am?.error}<span class="pill error" title={am.error}>!</span>{:else}{@render pill(am?.duration_sec, d.am)}{/if}
-											<span class="slash">/</span>
 											{#if pm?.error}<span class="pill error" title={pm.error}>!</span>{:else}{@render pill(pm?.duration_sec, d.pm)}{/if}
 										</td>
 									{/each}
@@ -378,7 +377,7 @@
 	.pill.error { background: var(--red-bg); color: var(--red); cursor: help; }
 
 	.pair { white-space: nowrap; }
-	.pair .pill { min-width: 1.8rem; padding: 0.2rem 0.45rem; }
+	.pair .pill { min-width: 1.8rem; padding: 0.2rem 0.45rem; margin-right: 0.5rem; }
 	.slash { color: #c9c2b5; margin: 0 0.2rem; }
 
 	.empty {
