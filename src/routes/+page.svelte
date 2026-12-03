@@ -144,15 +144,16 @@
 		<header>
 			<h1>Happy Commute</h1>
 			<p class="sub">
-				Live driving times · <strong>8:00</strong> house → {data.destination} ·
-				<strong>16:30</strong> {data.destination} → house · all times in minutes
+				Live driving times at <strong>8:00</strong> and <strong>16:30</strong>
 			</p>
+			<!--
 			<nav>
 				<span>Show last:</span>
 				{#each [2, 4, 8, 12, 26] as w}
 					<a href="?weeks={w}" class:active={data.weeks === w}>{w} wks</a>
 				{/each}
 			</nav>
+			-->
 		</header>
 
 		{#if data.readings.length === 0}
@@ -161,18 +162,18 @@
 			<section>
 				<h2>Averages</h2>
 				<div class="card">
-					<table>
+					<table style="width: auto;">
 						<thead>
 							<tr>
 								<th>House</th>
 								<th class="c">Morning</th>
 								<th class="c">Evening</th>
-								<th class="c">Round trip</th>
-								<th class="c">Morning range</th>
-								<th class="c">Evening range</th>
-								<th class="c">Avg traffic delay</th>
+								<!--<th class="c">Round trip</th>-->
+								<!--<th class="c">Morning range</th>
+								<th class="c">Evening range</th>-->
+								<!--<th class="c">Avg traffic delay</th>-->
 								<th class="r">Distance</th>
-								<th class="r">Days</th>
+								<!--<th class="r">Days</th>-->
 							</tr>
 						</thead>
 						<tbody>
@@ -181,14 +182,12 @@
 									<td class="label">{s.label}</td>
 									<td class="c">{@render pill(s.amAvg, amGroup)}</td>
 									<td class="c">{@render pill(s.pmAvg, pmGroup)}</td>
-									<td class="c">{@render pill(s.roundTrip, rtGroup)}</td>
-									<td class="c muted">{range(s.amMin, s.amMax)}</td>
-									<td class="c muted">{range(s.pmMin, s.pmMax)}</td>
-									<td class="c delay" class:up={s.delayAvg != null && Math.round(s.delayAvg / 60) > 0}>
-										{signedMins(s.delayAvg)}
-									</td>
+									<!--<td class="c">{@render pill(s.roundTrip, rtGroup)}</td>-->
+									<!--<td class="c muted">{range(s.amMin, s.amMax)}</td>
+									<td class="c muted">{range(s.pmMin, s.pmMax)}</td>-->
+									<!--<td class="c delay" class:up={s.delayAvg != null && Math.round(s.delayAvg / 60) > 0}>{signedMins(s.delayAvg)}</td>-->
 									<td class="r muted">{s.km == null ? '—' : (s.km / 1000).toFixed(1) + ' km'}</td>
-									<td class="r muted">{s.days}</td>
+									<!--<td class="r muted">{s.days}</td>-->
 								</tr>
 							{/each}
 						</tbody>
@@ -227,7 +226,7 @@
 			-->
 
 			<section>
-				<h2>Daily readings <small>morning / evening</small></h2>
+				<h2>Day by day</h2>
 				<div class="card">
 					<table>
 						<thead>
@@ -328,6 +327,7 @@
 		border: 1px solid var(--border);
 		border-radius: 6px;
 		overflow-x: auto;
+		display: inline-block;
 	}
 
 	table { border-collapse: collapse; width: 100%; font-size: 0.98rem; }

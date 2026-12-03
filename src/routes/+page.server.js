@@ -10,7 +10,7 @@ export async function load({ url }) {
 		auth: { persistSession: false, autoRefreshToken: false }
 	});
 
-	const weeks = Math.min(Math.max(Number(url.searchParams.get('weeks')) || 8, 1), 52);
+	const weeks = 52; //Math.min(Math.max(Number(url.searchParams.get('weeks')) || 8, 1), 52);
 	const since = new Date(Date.now() - weeks * 7 * 86_400_000).toISOString().slice(0, 10);
 
 	const [placesRes, readingsRes] = await Promise.all([
