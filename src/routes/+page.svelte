@@ -362,7 +362,7 @@
 	.delay.up { color: var(--red); }
 
 	.pill {
-		display: inline-block;
+		display: inline-block; 
 		min-width: 3rem;
 		padding: 0.2rem 0.6rem;
 		border-radius: 4px;
